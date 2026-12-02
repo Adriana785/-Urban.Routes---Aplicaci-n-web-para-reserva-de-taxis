@@ -3,5 +3,6 @@ Urban Routes es una aplicación web que crea rutas y calcula la duración y prec
 # -Que hice
 Tuve que analizar y descomponer los requisitos para encontrar zonas grises, ejecutar pruebas de regresión y diseñar el respectivo informe de errores; además, diseñe casos de prueba para calcular el tiempo y el costo de un viaje compartido.
 Validé la lógica de negocio mediante técnicas como clases de equivalencia y valores límite, diseñando casos de prueba detallados y un diagrama de flujo que muestra cómo se selecciona la velocidad del automóvil según la hora de salida.
+Realice pruebas de diseño y funcionalidad en dos entornos (Google Chrome, resolución de pantalla 800x600 y Firefox, resolución de pantalla 1920x1080)
 # -Skills
-Pruebas de regresión, clases de equivalencia, valores límite, informe de errores, diagrama de flujo.
+Pruebas de regresión, clases de equivalencia, valores límite, informe de errores a través de Jira, diagrama de flujo, pruebas positivas y negativas.
